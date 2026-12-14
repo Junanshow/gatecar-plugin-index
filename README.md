@@ -10,7 +10,13 @@
 https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 ```
 
-目录已收录 **穿针引线插件 · 场地工作室 2.0.0**，将穿针引线场地与地图编辑器合并为一个插件，支持在 APP 内新建地图、设置场地、编辑、应用和导出。源码与安装说明见 [穿针引线插件 · 场地工作室](https://github.com/chenlz125/gatecar-thread-the-needle)。升级前请先导出需要保留的地图，再卸载旧场地包和旧编辑器。索引仅保留合并后的一个条目。
+### 穿针引线插件 · 场地工作室 2.2.0
+
+[下载插件与查看版本说明](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v2.2.0) · [在自己的电脑配置 Unity 和试跑](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v2.2.0/LOCAL-SETUP.md)
+
+Windows x64，GateCar 1.4.5 起。可编辑场地、使用双车型原生仿真、查看微型阿克曼车模、配置传感器、标定和回看记录。Python、C/C++ 编译器、SDK 与仿真源码已随包提供。升级前请备份布局与项目设置。
+
+需要完整物理试跑时，在自己的电脑安装并激活 Unity 6000.3.30f1，解压发布页的插件 ZIP，按上方教程运行 Build-Local.ps1，安装生成的本机包。社区包不附带预编译的 Unity 播放器。原有的 2.1.0 仍供 GateCar 1.4.4 使用。
 
 也可以使用“插件市场 → 安装插件”的 GitHub 仓库地址或本地 ZIP 入口安装插件。
 
