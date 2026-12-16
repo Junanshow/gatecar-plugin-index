@@ -10,13 +10,15 @@
 https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 ```
 
-### 穿针引线插件 · 场地工作室 2.2.0
+### 穿针引线插件 · 场地工作室 3.3.0
 
-[下载插件与查看版本说明](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v2.2.0) · [在自己的电脑配置 Unity 和试跑](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v2.2.0/LOCAL-SETUP.md)
+[下载安装包](https://github.com/chenlz125/gatecar-thread-the-needle/releases/download/v3.3.0/thread-the-needle.zip) · [版本说明与校验值](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.3.0) · [安装与排错](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.0/LOCAL-SETUP.md) · [规则与验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.0/sdk/规则与验收.md)
 
-Windows x64，GateCar 1.4.5 起。可编辑场地、使用双车型原生仿真、查看微型阿克曼车模、配置传感器、标定和回看记录。Python、C/C++ 编译器、SDK 与仿真源码已随包提供。升级前请备份布局与项目设置。
+Windows x64，GateCar 1.4.5 起。可从本索引安装，或在「插件市场 → 安装插件 → 本地插件包」选择下载的 ZIP。内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 工具链，安装后直接试跑，无需另装游戏引擎或登录账号。
 
-需要完整物理试跑时，在自己的电脑安装并激活 Unity 6000.3.30f1，解压发布页的插件 ZIP，按上方教程运行 Build-Local.ps1，安装生成的本机包。社区包不附带预编译的 Unity 播放器。原有的 2.1.0 仍供 GateCar 1.4.4 使用。
+打开「场地工作室 → 场地编辑」，选「小门 270 mm」后点「Godot 试车」。可放 3–10 扇门，填写预排路线或由插件生成练习路线。支持重复穿门、计时判罚、CCD 与模拟 PAL、圆柱推移和倾倒、网格负压、日志标定与回放。小门和 9–10 门在插件中使用。原版双车型地图入口仍保留。
+
+升级前请导出场地、设置与回放。索引保留 2.2.0 和适用于 GateCar 1.4.4 的 2.1.0。
 
 也可以使用“插件市场 → 安装插件”的 GitHub 仓库地址或本地 ZIP 入口安装插件。
 
