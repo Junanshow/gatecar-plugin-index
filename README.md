@@ -74,4 +74,10 @@ python tools/validate_index.py
 python tools/validate_index.py --check-commits
 ```
 
-第二条命令还检查仓库是否公开、固定提交是否存在。索引元数据与本仓库校验代码采用 MIT 许可证，插件采用各自仓库声明的许可证。
+第二条命令还检查仓库是否公开、固定提交是否存在。
+
+## 许可证
+
+Copyright (c) 2026 chenlz125
+
+本仓库的索引编排、自有元数据和校验代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。收录插件的许可由各插件仓库对应版本的声明决定。
